@@ -13,12 +13,12 @@
     "red_min": null,
     "invert": true
   },
-  "current_value": 0.8,
-  "current_date": "2026-10-29",
+  "current_value": 0.61,
+  "current_date": "2026-11-30",
   "status": "yellow",
   "trend": "deteriorating",
-  "change_value": -0.07,
-  "change_percent": -8.05,
+  "change_value": 0.02,
+  "change_percent": 3.39,
   "data": [
     {
       "date": "1981-09-01",
@@ -94282,6 +94282,182 @@
       "raw_values": {
         "DGS10": 4.98,
         "DGS3MO": 4.18
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "value": 0.78,
+      "raw_values": {
+        "DGS10": 4.94,
+        "DGS3MO": 4.16
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "value": 0.7,
+      "raw_values": {
+        "DGS10": 4.91,
+        "DGS3MO": 4.21
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "value": 0.74,
+      "raw_values": {
+        "DGS10": 4.95,
+        "DGS3MO": 4.21
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "value": 0.69,
+      "raw_values": {
+        "DGS10": 4.9,
+        "DGS3MO": 4.21
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "value": 0.67,
+      "raw_values": {
+        "DGS10": 4.84,
+        "DGS3MO": 4.17
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "value": 0.67,
+      "raw_values": {
+        "DGS10": 4.86,
+        "DGS3MO": 4.19
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "value": 0.64,
+      "raw_values": {
+        "DGS10": 4.88,
+        "DGS3MO": 4.24
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "value": 0.68,
+      "raw_values": {
+        "DGS10": 4.98,
+        "DGS3MO": 4.3
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "value": 0.68,
+      "raw_values": {
+        "DGS10": 4.98,
+        "DGS3MO": 4.3
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "value": 0.78,
+      "raw_values": {
+        "DGS10": 5.1,
+        "DGS3MO": 4.32
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "value": 0.83,
+      "raw_values": {
+        "DGS10": 5.15,
+        "DGS3MO": 4.32
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "value": 0.78,
+      "raw_values": {
+        "DGS10": 5.12,
+        "DGS3MO": 4.34
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "value": 0.77,
+      "raw_values": {
+        "DGS10": 5.1,
+        "DGS3MO": 4.33
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "value": 0.73,
+      "raw_values": {
+        "DGS10": 5.07,
+        "DGS3MO": 4.34
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "value": 0.7,
+      "raw_values": {
+        "DGS10": 5.04,
+        "DGS3MO": 4.34
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "value": 0.6,
+      "raw_values": {
+        "DGS10": 4.92,
+        "DGS3MO": 4.32
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "value": 0.55,
+      "raw_values": {
+        "DGS10": 4.92,
+        "DGS3MO": 4.37
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "value": 0.55,
+      "raw_values": {
+        "DGS10": 4.91,
+        "DGS3MO": 4.36
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "value": 0.51,
+      "raw_values": {
+        "DGS10": 4.85,
+        "DGS3MO": 4.34
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "value": 0.51,
+      "raw_values": {
+        "DGS10": 4.85,
+        "DGS3MO": 4.34
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "value": 0.59,
+      "raw_values": {
+        "DGS10": 4.94,
+        "DGS3MO": 4.35
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "value": 0.61,
+      "raw_values": {
+        "DGS10": 4.93,
+        "DGS3MO": 4.32
       }
     }
   ]
